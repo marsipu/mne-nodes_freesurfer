@@ -1,5 +1,15 @@
 # FreeSurfer nodes for MNE-Nodes
 
+> [!IMPORTANT]
+> **This plugin is discontinued.** Its nodes are now available without it:
+>
+> - `recon-all` is a built-in node of [MNE-Nodes](https://github.com/marsipu/mne-nodes).
+> - `make_watershed_bem` and other MNE functions that need FreeSurfer come with the
+>   [mne-functions](https://github.com/marsipu/mne-nodes_mne-functions) plugin.
+>
+> Update both, then remove this plugin with **Plugins > Manage Plugins > Remove**. Your
+> pipelines keep their nodes. This needs a version of MNE-Nodes newer than 0.2.2.
+
 This plugin owns the FreeSurfer node definitions:
 
 - `recon-all`: an executable command node requiring a BIDS `anat` image and
