@@ -1,13 +1,9 @@
 """FreeSurfer-dependent Python callables exposed to MNE-Nodes.
 
-Use the original MNE callable so subprocess execution imports mne.bem directly
-and does not require this GUI plugin to be installed inside WSL.
+mne-nodes imports the function selected by the placeholder below from mne, so
+subprocess execution imports mne.bem directly and does not require this GUI plugin
+to be installed inside WSL.
 """
 
-from mne.bem import make_watershed_bem as watershed_bem
-
-make_watershed_bem = watershed_bem
-
-__all__ = ["make_watershed_bem"]
-__all__ += ['watershed_bem']
-
+# mne-nodes-category: FreeSurfer
+# mne-nodes: mne.bem:make_watershed_bem -> subject

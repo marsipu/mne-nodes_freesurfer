@@ -4,8 +4,8 @@ This plugin owns the FreeSurfer node definitions:
 
 - `recon-all`: an executable command node requiring a BIDS `anat` image and
   outputting the reconstructed `subject`.
-- `make_watershed_bem`: the original `mne.bem.make_watershed_bem` callable,
-  marked `uses_freesurfer` for isolated native/WSL execution.
+- `make_watershed_bem`: `mne.bem.make_watershed_bem`, selected with an API placeholder
+  and marked `uses_freesurfer` for isolated native/WSL execution.
 
 Requires a version of MNE-Nodes supporting `command`, `command_args` and
 `uses_freesurfer` metadata.
@@ -36,8 +36,8 @@ belong to MNE-Nodes, not this plugin. Normally no executable paths are needed:
 the WSL terminal environment is used first, with installation discovery as a
 fallback.
 
-Select a T1 image in the input widget's `anat` tab and connect the input node's
-`anat` port to `recon-all`. The image path is passed to `-i`, and its BIDS label
+Select a recording of a subject with a T1 image in the BIDS dataset and connect the
+input node's `anat` port to `recon-all`. The image path is passed to `-i`, and its BIDS label
 determines the FreeSurfer subject name (`sub-01` for BIDS subject `01`).
 No existing FreeSurfer subject is needed, and there is no `subject` input.
 Connect the output `subject` to downstream
